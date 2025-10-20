@@ -39,11 +39,3 @@
 2. Click "Exit" button
 3. **Expected Result**: Final balance dialog appears, then application closes
 
-## Screenshots Needed:
-- [ ] Initial application launch
-- [ ] Setting initial balance
-- [ ] Successful deposit
-- [ ] Successful withdrawal
-- [ ] Insufficient funds error
-- [ ] Invalid input error
-- [ ] Final balance on exit

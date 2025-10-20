@@ -20,7 +20,6 @@ public class BankBalanceApp extends JFrame implements ActionListener {
     // Model
     private BigDecimal balance = BigDecimal.ZERO;
     private final NumberFormat currency = NumberFormat.getCurrencyInstance();
-    private boolean initialBalanceSet = false;
 
     public BankBalanceApp() {
         super("Bank Balance App");
@@ -96,10 +95,9 @@ public class BankBalanceApp extends JFrame implements ActionListener {
                 updateBalanceLabel();
                 
                 // Disable initial balance components after first use
+                // Disable initial balance components after first use
                 initialBalanceField.setEnabled(false);
                 setBalanceBtn.setEnabled(false);
-                initialBalanceSet = true;
-                
                 info("Initial balance set to " + currency.format(balance) + 
                      "\nYou can now make deposits and withdrawals.");
 
